@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0102/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 維摩經疏記鈔
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X19/X19n0345.xml
+    old_id: X19n0345
+hash: sha256:68cc3ab8f11b61d9932d5335ec9e87a1dfb676ae57d3b377078012fb3cd18836

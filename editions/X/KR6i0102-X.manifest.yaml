@@ -1,0 +1,130 @@
+canonical_identifier: bkk:krp/KR6i0102/X/v1
+canonical_location: https://kanripo.org/bkk/KR6i0102/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 維摩經疏記鈔
+  identifiers:
+    krp: KR6i0102
+    cbeta: X19n0345
+    cbeta_old_id: X19n0345
+    authorityid: CA0003309
+    json_key: X0345
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X19/X19n0345.xml
+    old_id: X19n0345
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0102_000-X.yaml, hash: 'sha256:68cc3ab8f11b61d9932d5335ec9e87a1dfb676ae57d3b377078012fb3cd18836'}
+  - {seq: 4, filename: KR6i0102_004-X.yaml, hash: 'sha256:8c5757675069c93fdf0873c14e14202584b52ccb086f64be7c2466a305005d7f'}
+  - {seq: 5, filename: KR6i0102_005-X.yaml, hash: 'sha256:137d5da22072cd0d4c02f44175141c90c2144aaa456aed58a0d3db402f14641d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0102_000-X.markers.yaml, hash: 'sha256:c6d30fad581d60c7510e6896d548f418317f658259297d6785fe12e326ebe2b0'}
+  - {seq: 4, role: markers, filename: assets/KR6i0102_004-X.markers.yaml, hash: 'sha256:be7a4fd997dcbc1ea292d37a9fae7847bc29953e9c6e94491d6112fa0a843bc5'}
+  - {seq: 5, role: markers, filename: assets/KR6i0102_005-X.markers.yaml, hash: 'sha256:ca59da72112e592326ac13cdfc4617d7e4018b80d3505017e83f33106a0b281c'}
+table_of_contents:
+- ref:
+    seq: 4
+    marker_id: KR6i0102_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 7902
+  label: 維摩經疏第四中卷
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0102_X_004-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0102_X_004-mulu-2
+    span:
+    - body
+    - 3574
+    - 3574
+  label: 第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0102_X_004-mulu-3
+    span:
+    - body
+    - 5967
+    - 5967
+  label: 第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0102_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 9312
+  label: 維摩經疏第五卷
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0102_X_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0102_X_005-mulu-2
+    span:
+    - body
+    - 2072
+    - 2072
+  label: 第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0102_X_005-mulu-3
+    span:
+    - body
+    - 4400
+    - 4400
+  label: 第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0102_X_005-mulu-4
+    span:
+    - body
+    - 6134
+    - 6134
+  label: 第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0102_X_005-mulu-5
+    span:
+    - body
+    - 8483
+    - 8483
+  label: 第十九
+  type: mulu
+  level: 1
+hash: sha256:523cb90c1cedc48a84b67e70442381004466fc7d303c042078e1d06fa15cf8dc
